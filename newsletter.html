@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter | Dédal des Couleurs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">DDC</a>
+
+        <nav class="navigation">
+            <a href="index.html">ACCUEIL</a>
+            <a href="galerie.html">LA GALERIE</a>
+            <a href="oeuvres.html">ŒUVRES</a>
+            <a href="newsletter.html" class="active">NEWSLETTER</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <details class="mobile-menu">
+            <summary aria-label="Ouvrir le menu">☰</summary>
+            <nav>
+                <a href="index.html">ACCUEIL</a>
+                <a href="galerie.html">LA GALERIE</a>
+                <a href="oeuvres.html">ŒUVRES</a>
+                <a href="newsletter.html">NEWSLETTER</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+        </details>
+    </header>
+
+    <main class="newsletter-page">
+
+        <section class="newsletter-heading">
+            <p class="eyebrow">RESTONS EN CONTACT</p>
+            <h1>Recevez nos actualités.</h1>
+            <p>
+                Inscrivez-vous à notre newsletter pour découvrir
+                nos nouvelles œuvres, expositions et actualités.
+            </p>
+        </section>
+
+        <section class="newsletter-form-section">
+
+            <div class="newsletter-decoration" aria-hidden="true">
+                <div class="newsletter-circle"></div>
+                <div class="newsletter-shape"></div>
+            </div>
+
+            <form class="newsletter-form" action="#" method="get">
+
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom"
+                       placeholder="Votre nom" required>
+
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom"
+                       placeholder="Votre prénom" required>
+
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email"
+                       placeholder="exemple@email.com" required>
+
+                <button type="submit">S'INSCRIRE</button>
+
+                <p class="form-note">
+                    Inscription gratuite à notre newsletter.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p>DÉDAL DES COULEURS</p>
+    </footer>
+
+</body>
+</html>
