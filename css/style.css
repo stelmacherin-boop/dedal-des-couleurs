@@ -789,3 +789,7 @@ footer {
         transform: translateY(0);
     }
 }
+/* Correction du contraste WAVE */
+.contact-content .eyebrow {
+    color: var(--or);
+}
